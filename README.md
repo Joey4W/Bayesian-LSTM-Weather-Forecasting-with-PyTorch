@@ -26,7 +26,7 @@ Evaluated on unseen test sequences from DWD historical climate records:
 Standard neural networks output a single deterministic number (e.g., *"Tomorrow will be 14.2°C"*) without indicating whether the forecast is certain or volatile. This project captures both types of uncertainty in pure PyTorch:
 
 * **Epistemic Uncertainty (Model Uncertainty):** Achieved via **Monte Carlo (MC) Dropout**, keeping dropout layers active across 100 stochastic forward passes at inference time.
-* **Aleatoric Uncertainty (Data Noise):** Achieved via a dual-head architecture predicting both the mean (μ) and log-variance (\(\log \sigma^2\)), trained with **Gaussian Negative Log-Likelihood (`GaussianNLLLoss`)**.
+* **Aleatoric Uncertainty (Data Noise):** Achieved via a dual-head architecture predicting both the mean (μ) and log-variance ($\log \sigma^2$), trained with **Gaussian Negative Log-Likelihood (`GaussianNLLLoss`)**.
 
 ---
 
@@ -55,7 +55,7 @@ Standard neural networks output a single deterministic number (e.g., *"Tomorrow 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/Joey4W/Bayesian-LSTM-Weather-Forecasting-with-PyTorch.git
-   cd your-repo-name
+   cd Bayesian-LSTM-Weather-Forecasting-with-PyTorch
    ```
 
 2. **Install dependencies:**
