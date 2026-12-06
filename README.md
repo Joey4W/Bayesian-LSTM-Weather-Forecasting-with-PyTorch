@@ -1,8 +1,8 @@
 # Bayesian LSTM Weather Forecasting with PyTorch
 
-![Python](https://shields.io)
-![PyTorch](https://shields.io)
-![License: MIT](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3.14.4%2B-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 A probabilistic deep learning pipeline built in **PyTorch** that forecasts daily mean temperatures (`TMK`) from historical **Deutscher Wetterdienst (DWD)** observations—outputting both point predictions and **calibrated 95% confidence intervals**.
 
@@ -34,7 +34,7 @@ Standard neural networks output a single deterministic number (e.g., *"Tomorrow 
 
 1. **Automated DWD Data Ingestion & Cleaning:** Parses historical and recent daily climate summaries (`TMK`), sanitizes DWD missing-sensor flags (`-999`), and interpolates gaps to preserve daily sequence continuity.
 2. **Preprocessing & Window Engineering:** Applies Z-score standardization (`StandardScaler`) and constructs sliding windows of past daily temperatures.
-
+3. **Custom Sequence Inference:** Allows users to input any recent multi-day temperature sequence in the final notebook cell to generate next-day predictions with 95% error margins.
 ---
 
 ## Repository Structure
@@ -43,6 +43,7 @@ Standard neural networks output a single deterministic number (e.g., *"Tomorrow 
 ├── forecast_chart.png                             # Test predictions with 95% confidence bands
 ├── tp_model.ipynb                                 # End-to-end Jupyter Notebook (data, training, evaluation, live inference)
 ├── produkt_klima_tag_19370101_20251231_05717.csv  # DWD-Data from a weatherstation located in Wuppertal
+├── requirements.txt                               # Python dependencies
 ├── LICENSE                                        # MIT License
 └── README.md                                      # Project documentation
 ```
@@ -53,7 +54,7 @@ Standard neural networks output a single deterministic number (e.g., *"Tomorrow 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Joey4W/Bayesian-LSTM-Weather-Forecasting-with-PyTorch.git
    cd your-repo-name
    ```
 
